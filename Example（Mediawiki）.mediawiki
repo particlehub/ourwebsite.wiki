@@ -38,21 +38,22 @@
 ;事物: 定义
 ===代码（用了HTML）===
 <code>
-#include <iostream>
-using namespace std;
-int main()
-{
-    cout<<"Hello, World!"<<endl;
-    return 0;
-}
-</code>
+#include <iostream><br />
+using namespace std;<br />
+int main()<br />
+{<br />
 
+    '''cout<<"Hello, World!"<<endl;<br />
+    '''return 0;<br />
+}<br />
+</code>
+<br />
 <code>
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello World");
-    }
-}
+public class HelloWorld {<br />
+    public static void main(String[] args) {<br />
+        System.out.println("Hello World");<br />
+    }<br />
+}<br />
 </code>
 <s>为什么Java花括号放在行末啊啊啊啊！！！！</s>
 
